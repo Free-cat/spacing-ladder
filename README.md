@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="docs/media/spacing-ladder-explainer.mp4"><img src="docs/media/spacing-ladder-explainer.gif" alt="A cramped product card is dropped into spacing-ladder. The skill compares pairs of gaps, points at what stuck to what, and the gaps are dragged from BAD to GOOD with the numbers rolling live." width="720"></a>
+  <a href="https://github.com/Free-cat/spacing-ladder/releases/download/v0.1.0/spacing-ladder-explainer.mp4"><img src="docs/media/spacing-ladder-explainer.gif" alt="A cramped product card is dropped into spacing-ladder. The skill compares pairs of gaps, points at what stuck to what, and the gaps are dragged from BAD to GOOD with the numbers rolling live." width="720"></a>
 </p>
 
 <p align="center">
-  <a href="docs/media/spacing-ladder-explainer.mp4">Watch with sound (MP4)</a>
+  <a href="https://github.com/Free-cat/spacing-ladder/releases/download/v0.1.0/spacing-ladder-explainer.mp4">Watch with sound (MP4)</a>
 </p>
 
 <p align="center">

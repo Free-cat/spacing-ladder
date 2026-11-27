@@ -122,7 +122,7 @@ for f in md_files:
         if not (p.parent / link).exists():
             broken.append(link)
     check(not broken, f"{f}: relative links and images resolve" + (f" (broken: {broken})" if broken else ""))
-for f in ["docs/media/spacing-ladder-explainer.gif", "docs/media/spacing-ladder-explainer.mp4"]:
+for f in ["docs/media/spacing-ladder-explainer.gif"]:
     check((root / f).is_file(), f"{f} exists")
     if (root / f).is_file():
         check((root / f).stat().st_size < 15 * 1024 * 1024, f"{f} is under 15 MB")
