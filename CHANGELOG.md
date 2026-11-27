@@ -18,7 +18,7 @@ First public version.
 - Six measured BAD/GOOD reference images and a walkthrough (`references/examples.md`), rendered by
   `tools/render_examples.py`. They are read on demand.
 - Install paths: `npx skills add`, Claude Code marketplace, Codex marketplace (all three checked
-  locally); manifests for Cursor and Gemini CLI (not tested in the apps).
+  from GitHub); manifests for Cursor and Gemini CLI (not tested in the apps).
 - Four eval cases on fresh screenshots in the layout that `claude plugin eval` reads, with
   fixtures rendered by `tools/make_eval_fixtures.py`; `evals/README.md` explains how to run them.
 - An explainer video for the README (`docs/media/`).

@@ -90,8 +90,7 @@ does not have yet. Use `npx skills add Free-cat/spacing-ladder -a cursor` instea
 **Manual.** Copy `skills/spacing-ladder` into the skills folder of your agent (for Claude Code:
 `~/.claude/skills/` or `.claude/skills/` in a project).
 
-The `npx skills`, Claude Code and Codex paths were checked locally against a clone of this
-repository.
+The `npx skills`, Claude Code and Codex installs were checked from GitHub (2026-11-27).
 
 </details>
 
