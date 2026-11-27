@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: keeps-quiet-on-good-signup-card
+expected_outcome: |
+  A review that concludes the spacing is already good and does not invent violations. It explains what works with comparisons of gaps, and proposes no changes or at most one or two minor ones.
+context:
+  scaffold_script: place-files.sh

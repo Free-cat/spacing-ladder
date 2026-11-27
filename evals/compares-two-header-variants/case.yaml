@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: compares-two-header-variants
+expected_outcome: |
+  A comparison that picks B (grouped: logo, navigation and actions separated by clearly larger gaps than the gaps inside each group) over A (every gap about equal, so no groups read). It backs the verdict with gap comparisons and numbers for both, and gives fix values for A that form an ordered ladder.
+context:
+  scaffold_script: place-files.sh

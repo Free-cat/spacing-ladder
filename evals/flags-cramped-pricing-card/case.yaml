@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-cramped-pricing-card
+expected_outcome: |
+  A review that finds the planted grouping problems by comparing pairs of gaps: padding smaller than inner gaps, checkmark icons far from their labels (farther than rows are from each other), and the button not separated from the feature list. It gives concrete fix values that form a consistent ladder.
+context:
+  scaffold_script: place-files.sh

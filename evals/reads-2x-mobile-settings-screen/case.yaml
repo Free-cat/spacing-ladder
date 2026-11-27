@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reads-2x-mobile-settings-screen
+expected_outcome: |
+  A review that first works out the scale (the image is 780 px wide, so a 2x phone screenshot of a 390 pt screen) and gives all numbers in pt, then finds: icons far from labels vs row step, section headings floating between blocks, and the Log out button too close to the list. Fixes form a consistent ladder in pt.
+context:
+  scaffold_script: place-files.sh
