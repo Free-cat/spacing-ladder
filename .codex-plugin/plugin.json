@@ -1,0 +1,11 @@
+{
+  "name": "spacing-ladder",
+  "description": "Reviews UI screenshots for spacing and grouping with the spacing ladder: related things sit closer than unrelated ones, and gaps grow from the inside out. Finds cramped, cluttered and sloppy layouts in cards, forms, headers, lists and pages.",
+  "version": "0.1.0",
+  "author": { "name": "Artem Melnikov" },
+  "homepage": "https://github.com/Free-cat/spacing-ladder",
+  "repository": "https://github.com/Free-cat/spacing-ladder",
+  "license": "MIT",
+  "keywords": ["ux", "ui", "design", "spacing", "whitespace", "proximity", "gestalt", "screenshot-review"],
+  "skills": "./skills/"
+}

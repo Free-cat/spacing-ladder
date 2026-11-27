@@ -1,0 +1,16 @@
+{
+  "name": "spacing-ladder",
+  "owner": { "name": "Artem Melnikov" },
+  "metadata": {
+    "description": "Spacing and grouping review of UI screenshots.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "spacing-ladder",
+      "source": "./",
+      "description": "Reviews UI screenshots for spacing and grouping with the spacing ladder: related things sit closer than unrelated ones, and gaps grow from the inside out. Finds cramped, cluttered and sloppy layouts in cards, forms, headers, lists and pages.",
+      "category": "design"
+    }
+  ]
+}
